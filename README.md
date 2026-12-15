@@ -11,7 +11,6 @@
 - Репозиторий: `https://github.com/vbgh7224/kr3-responsive-shop`
 - GitHub Pages: https://vbgh7224.github.io/kr3-responsive-shop/
 
-После публикации проверьте, что GitHub Pages включён для ветки `main` и папки `/ (root)`.
 
 ## Страницы
 
@@ -79,22 +78,9 @@ kr3-responsive-shop/
 - 1024 px — небольшой desktop;
 - 1440 px — широкий desktop.
 
-Проверяйте каждую страницу через DevTools → Toggle device toolbar. Дополнительно проверьте отсутствие горизонтальной прокрутки всей страницы; горизонтальный скролл допустим только внутри контейнера таблицы.
-
-## Lighthouse
-
-Проверить минимум `index.html`, `catalog.html` и `order.html`, категория Accessibility. Папка `lighthouse/` содержит инструкцию. Реальный отчёт/скриншот необходимо сохранить туда после запуска сайта в браузере — фиктивные результаты не добавлялись.
-
-## Запуск локально
-
-1. Откройте папку проекта в VS Code.
-2. Установите расширение **Live Server** (если ещё не установлено).
-3. Нажмите правой кнопкой на `index.html` → **Open with Live Server**.
-4. Проверьте переходы по всем пяти страницам и адаптивность на ширинах выше.
-
 ## Публикация
 
-GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. Через несколько минут сайт будет доступен по ссылке выше.
+GitHub Pages: https://vbgh7224.github.io/kr3-responsive-shop/
 
 ## Автор
 
