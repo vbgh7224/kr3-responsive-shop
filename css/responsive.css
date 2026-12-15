@@ -310,3 +310,58 @@ iframe {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Дополнительное исправление мобильной версии */
+@media (max-width: 600px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .main,
+  .container,
+  .hero {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero {
+    width: 100%;
+    padding: 20px 16px;
+    overflow: hidden;
+  }
+
+  .hero__title {
+    max-width: 100%;
+    font-size: clamp(24px, 7vw, 28px);
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .hero__text {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .hero__actions {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero__actions .button {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  .site-header,
+  .site-header__inner {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
